@@ -35,4 +35,9 @@ const calculate_distance = (instruct) => {
   return res;
 };
 
+const rearrage = (instruct) => {
+  instruct = instruct.split("")
+  
+}
+
 console.log(calculate_distance("obbvb")); //16
