@@ -13,7 +13,7 @@ def file_to_list(path):
 
 # <PART 1>: find 3 most common numbers
 def most_common(input):
-    arr = file_to_list("day-1_list.txt")
+    arr = file_to_list(input)
     c = Counter(arr)
 
     return c.most_common()[:3]
@@ -24,7 +24,7 @@ def most_common(input):
 
 # <PART 2>: find 3 least common numbers
 def least_common(input):
-    arr = file_to_list("day-1_list.txt")
+    arr = file_to_list(input)
     c = Counter(arr)
 
     return c.most_common()[-3:]
@@ -42,5 +42,5 @@ def multiply(items):
     return res
 
 
-print(multiply(most_common("./day-1_list.txt")))
-print(multiply(least_common("./day-1_list.txt")))
+print("most common:", multiply(most_common("inputs/day-1.txt")))
+print("least common:", multiply(least_common("inputs/day-1.txt")))

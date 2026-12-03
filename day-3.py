@@ -13,7 +13,7 @@ def count_rectangles(grid):
         for i in range((ft + 1), (len(line))):
           if (line[i] == "#"):
             st = i
-            print(ft, st)
+            # print(ft, st)
             next_index = (l_index + (st - ft))
             if next_index < len(grid):
               next_line = grid[next_index]
@@ -22,6 +22,6 @@ def count_rectangles(grid):
 
   return res
 
-with open(file="day-3_map.txt", mode="r", encoding="utf-8") as input:
+with open(file="inputs/day-3.txt", mode="r", encoding="utf-8") as input:
   input = input.read()
   print(count_rectangles(input))

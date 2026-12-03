@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 const distance_between = (d_from, d_to) => {
   const colors = "roygbv".split("");
 
@@ -22,7 +24,7 @@ const distance_between = (d_from, d_to) => {
 // console.log(distance_between("y", "r"))   // 4
 
 const calculate_distance = (instruct) => {
-  instruct = instruct.split("");
+  instruct = instruct.split("")
   let res = distance_between("r", instruct[0]);
 
   instruct.forEach((i, index) => {
@@ -35,9 +37,8 @@ const calculate_distance = (instruct) => {
   return res;
 };
 
-const rearrage = (instruct) => {
-  instruct = instruct.split("")
-  
-}
-
-console.log(calculate_distance("obbvb")); //16
+console.log(
+  calculate_distance(
+    readFileSync("inputs/day-2.txt", { flag: "r", encoding: "utf-8" }),
+  ),
+);
